@@ -22,7 +22,7 @@ var shapes = [
       1, 1, 1 ]
 ];
 var colors = [
-     'blue', 'blue', 'blue', 'blue', 'blue', 'blue', 'blue',
+     'plupre', 'plublue', 'plugreen', 'pluyellow', 'plucyan', 'plupurple', 'plupink'
 ];
 
 // creates a new 4x4 shape in global variable 'current'
